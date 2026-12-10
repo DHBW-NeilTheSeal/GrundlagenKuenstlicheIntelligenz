@@ -1,0 +1,24 @@
+{
+  "train_recordings": [
+    "anger_aufnahme_02",
+    "anger_aufnahme_03",
+    "disgust_aufnahme_01",
+    "disgust_aufnahme_03",
+    "fear_aufnahme_02",
+    "fear_aufnahme_03",
+    "joy_aufnahme_01",
+    "joy_aufnahme_03",
+    "sadness_aufnahme_02",
+    "sadness_aufnahme_03",
+    "surprise_aufnahme_01",
+    "surprise_aufnahme_03"
+  ],
+  "test_recordings": [
+    "anger_aufnahme_01",
+    "disgust_aufnahme_02",
+    "fear_aufnahme_01",
+    "joy_aufnahme_02",
+    "sadness_aufnahme_01",
+    "surprise_aufnahme_02"
+  ]
+}
