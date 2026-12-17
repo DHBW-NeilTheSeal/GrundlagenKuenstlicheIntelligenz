@@ -1,24 +1,124 @@
 {
+  "conditions": [
+    "maske",
+    "normal"
+  ],
+  "recordings_per_condition_and_emotion": [
+    {
+      "condition": "maske",
+      "emotion": "anger",
+      "recordings": 3
+    },
+    {
+      "condition": "maske",
+      "emotion": "disgust",
+      "recordings": 3
+    },
+    {
+      "condition": "maske",
+      "emotion": "fear",
+      "recordings": 3
+    },
+    {
+      "condition": "maske",
+      "emotion": "joy",
+      "recordings": 3
+    },
+    {
+      "condition": "maske",
+      "emotion": "neutral",
+      "recordings": 3
+    },
+    {
+      "condition": "maske",
+      "emotion": "sadness",
+      "recordings": 3
+    },
+    {
+      "condition": "maske",
+      "emotion": "surprise",
+      "recordings": 3
+    },
+    {
+      "condition": "normal",
+      "emotion": "anger",
+      "recordings": 3
+    },
+    {
+      "condition": "normal",
+      "emotion": "disgust",
+      "recordings": 3
+    },
+    {
+      "condition": "normal",
+      "emotion": "fear",
+      "recordings": 3
+    },
+    {
+      "condition": "normal",
+      "emotion": "joy",
+      "recordings": 3
+    },
+    {
+      "condition": "normal",
+      "emotion": "neutral",
+      "recordings": 3
+    },
+    {
+      "condition": "normal",
+      "emotion": "sadness",
+      "recordings": 3
+    },
+    {
+      "condition": "normal",
+      "emotion": "surprise",
+      "recordings": 3
+    }
+  ],
   "train_recordings": [
-    "anger_aufnahme_02",
-    "anger_aufnahme_03",
-    "disgust_aufnahme_01",
-    "disgust_aufnahme_03",
-    "fear_aufnahme_02",
-    "fear_aufnahme_03",
-    "joy_aufnahme_01",
-    "joy_aufnahme_03",
-    "sadness_aufnahme_02",
-    "sadness_aufnahme_03",
-    "surprise_aufnahme_01",
-    "surprise_aufnahme_03"
+    "maske_anger_aufnahme_02",
+    "maske_anger_aufnahme_03",
+    "maske_disgust_aufnahme_01",
+    "maske_disgust_aufnahme_03",
+    "maske_fear_aufnahme_02",
+    "maske_fear_aufnahme_03",
+    "maske_joy_aufnahme_01",
+    "maske_joy_aufnahme_03",
+    "maske_neutral_aufnahme_02",
+    "maske_neutral_aufnahme_03",
+    "maske_sadness_aufnahme_01",
+    "maske_sadness_aufnahme_03",
+    "maske_surprise_aufnahme_01",
+    "maske_surprise_aufnahme_03",
+    "normal_anger_aufnahme_01",
+    "normal_anger_aufnahme_02",
+    "normal_disgust_aufnahme_02",
+    "normal_disgust_aufnahme_03",
+    "normal_fear_aufnahme_01",
+    "normal_fear_aufnahme_02",
+    "normal_joy_aufnahme_02",
+    "normal_joy_aufnahme_03",
+    "normal_neutral_aufnahme_02",
+    "normal_neutral_aufnahme_03",
+    "normal_sadness_aufnahme_01",
+    "normal_sadness_aufnahme_03",
+    "normal_surprise_aufnahme_02",
+    "normal_surprise_aufnahme_03"
   ],
   "test_recordings": [
-    "anger_aufnahme_01",
-    "disgust_aufnahme_02",
-    "fear_aufnahme_01",
-    "joy_aufnahme_02",
-    "sadness_aufnahme_01",
-    "surprise_aufnahme_02"
+    "maske_anger_aufnahme_01",
+    "maske_disgust_aufnahme_02",
+    "maske_fear_aufnahme_01",
+    "maske_joy_aufnahme_02",
+    "maske_neutral_aufnahme_01",
+    "maske_sadness_aufnahme_02",
+    "maske_surprise_aufnahme_02",
+    "normal_anger_aufnahme_03",
+    "normal_disgust_aufnahme_01",
+    "normal_fear_aufnahme_03",
+    "normal_joy_aufnahme_01",
+    "normal_neutral_aufnahme_01",
+    "normal_sadness_aufnahme_02",
+    "normal_surprise_aufnahme_01"
   ]
 }
